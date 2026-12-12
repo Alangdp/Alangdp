@@ -1,72 +1,69 @@
-<br clear="both">
+<div align="center">
 
-<div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&text=Oi,%20eu%20sou%20o%20%C3%81lan%20:)&fontSize=20&fontColor=FFFFFF&fontAlign=50&fontAlignY=70&stroke=-&descSize=20&descAlign=50&descAlignY=50&textBg=false&theme=tokyonight"  />
+# Hi, I'm Álan 👋
+
+### Backend Developer · Java · TypeScript · Go
+
+Based in Novo Hamburgo, Brazil · Open to remote roles and relocation to Spain / Europe
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-alangdp-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alangdp/)
+
 </div>
 
-**`Desenvolvedor Backend`**
+---
 
-Me chamo Álan, tenho 20 anos e sou natural do Rio Grande do Sul. Concluí o técnico em Informática na IENH e atualmente curso Ciência da Computação na Universidade Feevale. Atualmente trabalho com Cobol e Java, mas já atuei como desenvolvedor fullstack, utilizando Java, TypeScript e outras tecnologias.
+## About me
 
-###
+I'm a backend developer with experience building web and ERP systems. At work I develop with **Java and COBOL**; in personal projects I build tools and APIs with **Java, TypeScript and Go**, usually around a practical problem I want to solve, file sharing, task scheduling, market data.
 
-<p align="left">✨ Criando bugs desde 2021<br>📚 Atualmente estudando Java e Springboot<br>🎯 Objetivo: Me tornar um desenvolvedor senior <br>🎲 Curiosidade: Gosto de analisar economia e investir em ações</p>
+- 🎓 Computer Science student at Universidade Feevale, graduating January 2028
+- 🛠️ Technical degree in Computer Science (IENH)
+- 💼 Currently working with Java and COBOL on ERP systems
+- 📈 I like analysing markets and investing, which is where some of my projects come from
+- 🌍 Portuguese native speaker, open to working in English or Spanish
 
-###
+## Featured projects
 
-<h2 align="left">💻 Me viro bem com</h2>
+- **[dstorage](https://github.com/Alangdp/dstorage)**, Tray app (TypeScript + Tauri) to upload files by drag-and-drop and get a shareable download link copied to your clipboard. Chunked uploads for large files, expiring links, upload history and background notifications.
+- **[IbovespaData](https://github.com/Alangdp/IbovespaData)**, API (TypeScript, Bun, Redis, Docker) serving 5 years of Brazilian stock and REIT (FII) price and dividend history, scoring assets with Bazin and Graham methods and simulating investments over time.
+- **[CallbackFX](https://github.com/Alangdp/CallbackFX)**, Declarative JavaFX framework (Java 17) that builds screens from annotations instead of FXML, resolving layout, validation and event binding at runtime via reflection. Five layers of automated tests, including snapshot testing.
+- **[dsync](https://github.com/Alangdp/dsync)**, Cross-platform task scheduler in Go: recurring jobs by interval or cron expression, running shell commands, file copies or Go programs, with a CLI and daemon.
+- **[SpaceDisk](https://github.com/Alangdp/SpaceDisk)**, Disk-usage visualiser in Go built to study trees, graphs and sorting, aiming for a tiny executable with no external libraries.
+
+## Tech stack
+
+**Languages:** Java · TypeScript / JavaScript · Go · COBOL · SQL
+**Backend:** Spring Boot · REST APIs · PostgreSQL · MySQL · MongoDB · Redis
+**Frontend:** React · HTML · CSS · Tailwind
+**Tools:** Git · Docker · Maven
 
 <div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="18" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="18" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="18" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" height="40" alt="go logo"  />
-  <img width="18" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="18" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
-  <img width="18" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="40" alt="tailwindcss logo"  />
-  <img width="18" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="18" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="40" alt="spring logo"  />
-  <img width="18" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="18" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="18" />
-  <img src="https://cdn.simpleicons.org/mongodb/47A248" height="40" alt="mongodb logo"  />
-  <img width="18" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="Java" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="40" alt="Spring" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="TypeScript" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" height="40" alt="Go" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="React" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="PostgreSQL" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="Docker" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git" />
 </div>
 
-### 📊 Estatísticas
+## GitHub stats
 
-<p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=Alangdp&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
-  />
-
-  <img 
-    align="left" 
-    alt="Top Languages" 
-    height="200" 
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alangdp&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9"  
-  />
+<p align="left">
+  <img height="180" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Alangdp&show_icons=true&theme=tokyonight&include_all_commits=true&locale=en" />
+  <img height="180" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alangdp&theme=tokyonight&layout=compact&custom_title=Top%20Languages&langs_count=9" />
 </p>
-
-<br clear="both">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alangdp/alangdp/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alangdp/alangdp/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/alangdp/alangdp/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/alangdp/alangdp/output/pacman-contribution-graph.svg">
 </picture>
